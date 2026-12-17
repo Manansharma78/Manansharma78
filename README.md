@@ -8,7 +8,7 @@
 - JavaScript , Typescript.
 
 **Frontend:**  
-- React.js , Next.js , Tailwind CSS , HTML5.  
+- React.js , Next.js   
 
 **Backend:**  
 - Node.js , Express.js , REST APIs. 
