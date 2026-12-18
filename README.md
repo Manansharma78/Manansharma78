@@ -1,7 +1,7 @@
 # Hello there 👋
 
 ![Profile Views](https://komarev.com/ghpvc/?username=MananSharma78&color=blue)
-- 💻 **Working on:** MERN stack, Java 
+- 💻 **Working on:** MERN , Java 
 
 ## 🛠 Skills & Tools  
 **Languages:**  
